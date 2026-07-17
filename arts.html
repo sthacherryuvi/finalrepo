@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="APU Arts & Recreation Hub — Indoor sports, arts, and mind games." />
+    <meta name="keywords" content="APU, arts, recreation, indoor sports, basketball, futsal, table tennis, carrom, chess, pottery" />
+    <meta name="author" content="APU Hub Team" />
+    <title>Arts & Recreation | APU Hub</title>
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-text">APU</span>
+                    <span class="logo-sub">HUB</span>
+                </a>
+            </div>
+            <button class="hamburger" aria-label="Toggle menu" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    
+    <!-- About Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('aboutDropdown')">About ▾</a>
+        <div id="aboutDropdown" class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="blog.html">Blog</a>
+        </div>
+    </li>
+    
+    <!-- Activities Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('activitiesDropdown')">Activities ▾</a>
+        <div id="activitiesDropdown" class="dropdown-content">
+            <a href="arts.html">Arts & Rec</a>
+            <a href="events.html">Events</a>
+            <a href="hiking.html">Hiking</a>
+            <a href="water_sports.html">Water Sports</a>
+        </div>
+    </li>
+    
+    <!-- Community Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('communityDropdown')">Community ▾</a>
+        <div id="communityDropdown" class="dropdown-content">
+            <a href="membership.html">Join Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="resources.html">Resources</a>
+            <a href="service.html">Service</a>
+        </div>
+    </li>
+    
+    <li><a href="login.html">Login</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-tag">Welcome to APU's Art & Recreation Core</span>
+                <h1>Discover Creative <span class="text-crimson">Indoor</span> <span class="text-amber">Adventures</span></h1>
+                <p class="hero-desc">Connect, create, and compete. Experience premium indoor sports, traditional arts, and mind games right here on campus.</p>
+                <div class="hero-buttons">
+                    <a href="#activities" class="btn btn-explore">Explore Hub <i class="fas fa-arrow-right"></i></a>
+                    <a href="#join" class="btn btn-register">Register Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-bar">
+            <div class="stat-item">
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Active Members</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="10">0</h3>
+                <p>Indoor Sports & Arts</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="35">0</h3>
+                <p>Annual Tournaments</p>
+            </div>
+        </section>
+
+        <section id="activities" class="section-container" aria-label="Activities">
+            <div class="section-header">
+                <h2>Our Indoor <span class="text-crimson">Recreations</span></h2>
+                <p>Carefully curated indoor segments to test your strategic depth and unleash your physical potential.</p>
+            </div>
+            <div class="grid-container">
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/events/basketball.png" alt="Indoor Basketball Arena Court" loading="lazy" />
+                        <span class="card-badge">Athletics</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Basketball</h3>
+                        <p>Hit the polished hardwood indoor court for fast-paced 3v3 scrimmages, shooting practices, and annual club tournaments.</p>
+                        <a href="events.html" class="card-link">View Events <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/football.jpg" alt="Indoor Futsal Soccer Ball on Pitch" loading="lazy" />
+                        <span class="card-badge">Athletics</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Futsal</h3>
+                        <p>Experience high-intensity, quick-passing indoor football matches on our premium campus futsal pitch.</p>
+                        <a href="events.html" class="card-link">View Events <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/tabletennis.jpg" alt="Table Tennis" loading="lazy" />
+                        <span class="card-badge">Sports</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Table Tennis</h3>
+                        <p>Fast-paced matches designed to sharpen your reflexes and improve focus. Open challenges every Friday evening.</p>
+                        <a href="events.html" class="card-link">View Events <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/carromboard.jpg" alt="Premium Carrom Board Focus Shot" loading="lazy" />
+                        <span class="card-badge">Tabletop</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Carrom Board</h3>
+                        <p>Master precise finger strikes and pocket angles. Unwind over casual double matches or step up for the campus championship.</p>
+                        <a href="events.html" class="card-link">View Events <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/chess.jpg" alt="Chess Piece King" loading="lazy" />
+                        <span class="card-badge">Mind Game</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Chess</h3>
+                        <p>Master your strategies and claim ultimate dominance on the checkered board during our intra-university leagues.</p>
+                        <a href="events.html" class="card-link">View Events <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/badminton.jpg" alt="Badminton" loading="lazy" />
+                        <span class="card-badge">Sports</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Badminton</h3>
+                        <p>Fast-paced rallies and precise smashes on our indoor courts. Open play every Tuesday and Thursday evening.</p>
+                        <a href="events.html" class="card-link">View Events <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="studios" class="section-container" aria-label="Creative studios">
+            <div class="section-header">
+                <h2>Hands-On <span class="text-amber">Creative Studios</span></h2>
+                <p>Get your hands dirty and shape your imagination with our fully equipped makerspaces and fine art labs.</p>
+            </div>
+            <div class="grid-container">
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/studios/pottery.png" alt="Pottery wheel spinning clay mold" loading="lazy" />
+                        <span class="card-badge studio-badge">Makerspace</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Pottery & Ceramics</h3>
+                        <p>Learn wheel-throwing techniques, hand-building, and glaze applications. Perfect for molding tactile masterworks.</p>
+                        <a href="events.html" class="card-link">Book a Session <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/studios/painting.jpg" alt="Art brushes and colorful oil paint on canvas palette" loading="lazy" />
+                        <span class="card-badge studio-badge">Fine Arts</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Fine Arts Gallery Lab</h3>
+                        <p>Express yourself through watercolor, acrylic painting, and charcoal sketching under skilled guild guidance.</p>
+                        <a href="events.html" class="card-link">Book a Session <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-container" style="text-align:center;">
+            <div class="section-header">
+                <h2>Listen to Our <span class="text-amber">Podcast</span></h2>
+            </div>
+            <div class="audio-container">
+                <audio controls>
+                    <source src="#" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <p>Episode 1: Introduction to APU Hub</p>
+            </div>
+        </section>
+
+        <section id="join" class="form-section" aria-label="Registration form">
+            <div class="form-wrapper">
+                <div class="form-info">
+                    <h2>Become a Part of <br /><span class="text-crimson">APU Hub</span></h2>
+                    <p>Fill out the application form. Our management team will process your application details within two university operational days.</p>
+                    <div class="contact-meta">
+                        <p><i class="fas fa-envelope"></i> apuhub@apu.edu.my</p>
+                        <p><i class="fas fa-map-marker-alt"></i> LBEF, Maitidevi, Kathmandu</p>
+                    </div>
+                </div>
+                <div class="form-container">
+                    <form id="membershipForm" novalidate>
+                        <div class="input-group">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" required placeholder="Your full name" aria-required="true" />
+                            <div class="error-message"></div>
+                        </div>
+                        <div class="input-group">
+                            <label for="studentId">APU Student ID <span class="required">*</span></label>
+                            <input type="text" id="studentId" required placeholder="NP0XXXXXX" aria-required="true" />
+                            <div class="error-message"></div>
+                        </div>
+                        <div class="input-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" required placeholder="your.email@apu.edu.my" aria-required="true" />
+                            <div class="error-message"></div>
+                        </div>
+                        <div class="input-group">
+                            <label for="interest">Interest <span class="required">*</span></label>
+                            <select id="interest" required aria-required="true">
+                                <option value="">-- Choose Segment --</option>
+                                <optgroup label="Sports">
+                                    <option value="basketball">Basketball</option>
+                                    <option value="futsal">Futsal</option>
+                                    <option value="tt">Table Tennis</option>
+                                    <option value="badminton">Badminton</option>
+                                </optgroup>
+                                <optgroup label="Tabletop">
+                                    <option value="carrom">Carrom Board</option>
+                                    <option value="chess">Chess</option>
+                                </optgroup>
+                                <optgroup label="Creative Studios">
+                                    <option value="pottery">Pottery & Ceramics</option>
+                                    <option value="painting">Fine Arts Painting</option>
+                                </optgroup>
+                            </select>
+                            <div class="error-message"></div>
+                        </div>
+                        <div class="input-group">
+                            <label>
+                                <input type="checkbox" id="terms" required aria-required="true" />
+                                I agree to the Terms & Conditions <span class="required">*</span>
+                            </label>
+                            <div class="error-message" id="termsError"></div>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Submit Registration</button>
+                        <button type="reset" class="btn btn-reset">Clear Form</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>APU Hub</h4>
+                <p>Your creative and recreational hub on campus.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <address>
+                    <p><i class="fas fa-envelope"></i> apuhub@apu.edu.my</p>
+                    <p><i class="fas fa-phone"></i> +977 5123456</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 APU Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

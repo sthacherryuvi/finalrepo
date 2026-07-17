@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Event details and registration." />
+    <meta name="keywords" content="APU, event, details, registration, basketball, tournament" />
+    <meta name="author" content="APU Hub Team" />
+    <title>Event Details | APU Hub</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-text">APU</span>
+                    <span class="logo-sub">HUB</span>
+                </a>
+            </div>
+            <button class="hamburger" aria-label="Toggle menu" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+           <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    
+    <!-- About Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('aboutDropdown')">About ▾</a>
+        <div id="aboutDropdown" class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="blog.html">Blog</a>
+        </div>
+    </li>
+    
+    <!-- Activities Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('activitiesDropdown')">Activities ▾</a>
+        <div id="activitiesDropdown" class="dropdown-content">
+            <a href="arts.html">Arts & Rec</a>
+            <a href="events.html">Events</a>
+            <a href="hiking.html">Hiking</a>
+            <a href="water_sports.html">Water Sports</a>
+        </div>
+    </li>
+    
+    <!-- Community Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('communityDropdown')">Community ▾</a>
+        <div id="communityDropdown" class="dropdown-content">
+            <a href="membership.html">Join Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="resources.html">Resources</a>
+            <a href="service.html">Service</a>
+        </div>
+    </li>
+    
+    <li><a href="login.html">Login</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="page-banner-content">
+                <h1>Event <span class="text-amber">Details</span></h1>
+            </div>
+        </section>
+
+        <section class="section-container" aria-label="Event details">
+            <div class="event-detail-container">
+                <div class="event-detail-image">
+                    <figure>
+                        <img src="images/events/basketball-tournament.png" alt="Basketball Tournament Event Banner" loading="lazy" />
+                        <figcaption>Annual Basketball 3v3 Tournament</figcaption>
+                    </figure>
+                </div>
+                <div class="event-detail-content">
+                    <h2>Basketball 3v3 Tournament</h2>
+                    <div class="event-detail-meta">
+                        <span><i class="fas fa-calendar-alt"></i> <time datetime="2026-12-15">December 15, 2026</time></span>
+                        <span><i class="fas fa-clock"></i> 8:00 AM - 5:00 PM</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Indoor Sports Complex, APU</span>
+                        <span><i class="fas fa-users"></i> 15/30 Spots Filled</span>
+                    </div>
+                    <div class="event-detail-description">
+                        <h3>About This Event</h3>
+                        <p>Join us for the annual APU Hub Basketball 3v3 Tournament! Teams of 3 players compete in a knockout format for the championship trophy and exciting prizes.</p>
+                        <h4>What to Bring:</h4>
+                        <ul>
+                            <li>Sports attire and basketball shoes</li>
+                            <li>Water bottle</li>
+                            <li>Your team (or join as a free agent)</li>
+                        </ul>
+                        <h4>Schedule:</h4>
+                        <ul>
+                            <li>8:00 AM - Registration & Warm-up</li>
+                            <li>9:00 AM - Group Stage Matches</li>
+                            <li>1:00 PM - Knockout Rounds</li>
+                            <li>4:00 PM - Finals & Award Ceremony</li>
+                        </ul>
+                    </div>
+                    <div class="event-detail-registration">
+                        <h3>Register Now</h3>
+                        <form id="eventRegistration" novalidate>
+                            <div class="input-group">
+                                <label for="regName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="regName" required placeholder="Your full name" />
+                                <div class="error-message"></div>
+                            </div>
+                            <div class="input-group">
+                                <label for="regEmail">Email <span class="required">*</span></label>
+                                <input type="email" id="regEmail" required placeholder="your.email@apu.edu.my" />
+                                <div class="error-message"></div>
+                            </div>
+                            <div class="input-group">
+                                <label for="regTeam">Team Name (Optional)</label>
+                                <input type="text" id="regTeam" placeholder="Enter team name or leave blank for free agent" />
+                            </div>
+                            <button type="submit" class="btn btn-submit">Confirm Registration</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>APU Hub</h4>
+                <p>Your creative and recreational hub on campus.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <address>
+                    <p><i class="fas fa-envelope"></i> apuhub@apu.edu.my</p>
+                    <p><i class="fas fa-phone"></i> +977 5123456</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 APU Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

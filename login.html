@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to APU Hub - Access your member dashboard." />
+    <meta name="keywords" content="APU, login, member, dashboard, account" />
+    <meta name="author" content="APU Hub Team" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Login | APU Hub</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-text">APU</span>
+                    <span class="logo-sub">HUB</span>
+                </a>
+            </div>
+            <button class="hamburger" aria-label="Toggle menu" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+           <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    
+    <!-- About Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('aboutDropdown')">About ▾</a>
+        <div id="aboutDropdown" class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="blog.html">Blog</a>
+        </div>
+    </li>
+    
+    <!-- Activities Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('activitiesDropdown')">Activities ▾</a>
+        <div id="activitiesDropdown" class="dropdown-content">
+            <a href="arts.html">Arts & Rec</a>
+            <a href="events.html">Events</a>
+            <a href="hiking.html">Hiking</a>
+            <a href="water_sports.html">Water Sports</a>
+        </div>
+    </li>
+    
+    <!-- Community Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('communityDropdown')">Community ▾</a>
+        <div id="communityDropdown" class="dropdown-content">
+            <a href="membership.html">Join Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="resources.html">Resources</a>
+            <a href="service.html">Service</a>
+        </div>
+    </li>
+    
+    <li><a href="login.html">Login</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="page-banner-content">
+                <h1>Member <span class="text-amber">Login</span></h1>
+                <p>Access your APU Hub member dashboard.</p>
+            </div>
+        </section>
+
+        <section class="section-container" aria-label="Login form">
+            <div class="login-wrapper">
+                <div class="login-container">
+                    <div class="login-header">
+                        <div class="login-icon">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h2>Welcome Back!</h2>
+                        <p>Login to your APU Hub account</p>
+                    </div>
+
+                    <form id="loginForm" novalidate>
+                        <div class="input-group">
+                            <label for="loginEmail">Email Address <span class="required">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="loginEmail" required placeholder="your.email@apu.edu.my" />
+                            </div>
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="loginPassword">Password <span class="required">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="loginPassword" required placeholder="Enter your password" />
+                                <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="error-message"></div>
+                        </div>
+
+                        <div class="login-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="rememberMe" />
+                                Remember me
+                            </label>
+                            <a href="#" class="forgot-password">Forgot password?</a>
+                        </div>
+
+                        <button type="submit" class="btn btn-submit">Login <i class="fas fa-arrow-right"></i></button>
+
+                        <div class="login-footer">
+                            <p>Don't have an account? <a href="membership.html">Join APU Hub</a></p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Login Info Sidebar -->
+                <div class="login-info">
+                    <div class="login-info-content">
+                        <h3>Member Benefits</h3>
+                        <ul>
+                            <li><i class="fas fa-calendar-check"></i> Priority event registration</li>
+                            <li><i class="fas fa-chalkboard-teacher"></i> Access to workshops & training</li>
+                            <li><i class="fas fa-users"></i> Connect with community members</li>
+                            <li><i class="fas fa-download"></i> Exclusive resources & guides</li>
+                            <li><i class="fas fa-trophy"></i> Participate in tournaments</li>
+                            <li><i class="fas fa-percent"></i> Member-only discounts</li>
+                        </ul>
+                        <a href="membership.html" class="btn btn-register" style="margin-top:20px; width:100%; justify-content:center;">
+                            Become a Member <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>APU Hub</h4>
+                <p>Your creative and recreational hub on campus.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <address>
+                    <p><i class="fas fa-envelope"></i> apuhub@apu.edu.my</p>
+                    <p><i class="fas fa-phone"></i> +977 5123456</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 APU Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

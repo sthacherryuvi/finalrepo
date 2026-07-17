@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="APU Hub FAQ - Frequently asked questions." />
+    <meta name="keywords" content="APU, FAQ, questions, membership, events, hiking, water sports, service" />
+    <meta name="author" content="APU Hub Team" />
+    <title>FAQ | APU Hub</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-text">APU</span>
+                    <span class="logo-sub">HUB</span>
+                </a>
+            </div>
+            <button class="hamburger" aria-label="Toggle menu" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+           <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    
+    <!-- About Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('aboutDropdown')">About ▾</a>
+        <div id="aboutDropdown" class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="blog.html">Blog</a>
+        </div>
+    </li>
+    
+    <!-- Activities Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('activitiesDropdown')">Activities ▾</a>
+        <div id="activitiesDropdown" class="dropdown-content">
+            <a href="arts.html">Arts & Rec</a>
+            <a href="events.html">Events</a>
+            <a href="hiking.html">Hiking</a>
+            <a href="water_sports.html">Water Sports</a>
+        </div>
+    </li>
+    
+    <!-- Community Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('communityDropdown')">Community ▾</a>
+        <div id="communityDropdown" class="dropdown-content">
+            <a href="membership.html">Join Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="resources.html">Resources</a>
+            <a href="service.html">Service</a>
+        </div>
+    </li>
+    
+    <li><a href="login.html">Login</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="page-banner-content">
+                <h1>Frequently Asked <span class="text-amber">Questions</span></h1>
+                <p>Everything you need to know about APU Hub.</p>
+            </div>
+        </section>
+
+        <section class="section-container" aria-label="FAQ search">
+            <div class="faq-search">
+                <input type="text" id="faqSearch" placeholder="Search FAQs..." aria-label="Search frequently asked questions" />
+            </div>
+
+            <div class="faq-categories">
+                <button class="faq-cat-btn active" data-cat="all" aria-pressed="true">All</button>
+                <button class="faq-cat-btn" data-cat="membership" aria-pressed="false">Membership</button>
+                <button class="faq-cat-btn" data-cat="events" aria-pressed="false">Events</button>
+                <button class="faq-cat-btn" data-cat="activities" aria-pressed="false">Activities</button>
+                <button class="faq-cat-btn" data-cat="general" aria-pressed="false">General</button>
+            </div>
+
+            <div class="faq-accordion" id="faqAccordion">
+                <!-- Membership Category -->
+                <div class="faq-item active" data-category="membership">
+                    <button class="faq-question" aria-expanded="true">
+                        <h3>How do I become a member of APU Hub?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can become a member by filling out the registration form on our <a href="membership.html">Join Us page</a>. Once submitted, our team will process your application within 2 business days.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="membership">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>Is there a membership fee?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, membership is completely free for all APU students. We believe in providing accessible recreational opportunities for everyone.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="membership">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>Can I join if I'm not a student at APU?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Currently, APU Hub membership is exclusively for APU students. However, we occasionally host events that are open to the public.</p>
+                    </div>
+                </div>
+
+                <!-- Events Category -->
+                <div class="faq-item" data-category="events">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>How do I register for events?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Event registration can be done through our <a href="events.html">Events page</a>. Simply find the event you're interested in and click the "Register Now" button.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="events">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>Do I need to be a member to attend events?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Some events are open to all students, while others are exclusive to APU Hub members. Check the event description for eligibility requirements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="events">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>What happens if I need to cancel my event registration?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can cancel your registration by contacting us at apuhub@apu.edu.my at least 48 hours before the event.</p>
+                    </div>
+                </div>
+
+                <!-- Activities Category -->
+                <div class="faq-item" data-category="activities">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>What activities does APU Hub offer?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer four main activity areas: Arts & Recreation (indoor sports and creative arts), Hiking Club (outdoor adventures), Water Sports (kayaking, rafting, swimming), and Community Service (environmental initiatives).</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="activities">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>What equipment do I need for hiking trips?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We recommend comfortable hiking shoes, water, snacks, sunscreen, and a hat. We'll provide more details before each trip via email.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="activities">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>Do I need to bring my own equipment?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>For most activities, equipment is provided. For sports like basketball and futsal, you may bring your own gear if preferred.</p>
+                    </div>
+                </div>
+
+                <!-- General Category -->
+                <div class="faq-item" data-category="general">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>How can I get involved with organizing events?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We're always looking for passionate students to join our committee. Contact us at apuhub@apu.edu.my to express your interest.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="general">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>What are the operating hours?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>APU Hub activities run throughout the week. Check our <a href="events.html">Events page</a> for specific dates and times of upcoming activities.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="general">
+                    <button class="faq-question" aria-expanded="false">
+                        <h3>Is there a social media presence for APU Hub?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! Follow us on Instagram, Facebook, and YouTube for the latest updates, event announcements, and behind-the-scenes content.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>APU Hub</h4>
+                <p>Your creative and recreational hub on campus.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <address>
+                    <p><i class="fas fa-envelope"></i> apuhub@apu.edu.my</p>
+                    <p><i class="fas fa-phone"></i> +977 5123456</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 APU Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

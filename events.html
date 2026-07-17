@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="APU Hub Events - Upcoming activities and tournaments." />
+    <meta name="keywords" content="APU, events, tournaments, activities, sports, hiking, service" />
+    <meta name="author" content="APU Hub Team" />
+    <title>Events | APU Hub</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-text">APU</span>
+                    <span class="logo-sub">HUB</span>
+                </a>
+            </div>
+            <button class="hamburger" aria-label="Toggle menu" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+           <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    
+    <!-- About Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('aboutDropdown')">About ▾</a>
+        <div id="aboutDropdown" class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="blog.html">Blog</a>
+        </div>
+    </li>
+    
+    <!-- Activities Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('activitiesDropdown')">Activities ▾</a>
+        <div id="activitiesDropdown" class="dropdown-content">
+            <a href="arts.html">Arts & Rec</a>
+            <a href="events.html">Events</a>
+            <a href="hiking.html">Hiking</a>
+            <a href="water_sports.html">Water Sports</a>
+        </div>
+    </li>
+    
+    <!-- Community Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('communityDropdown')">Community ▾</a>
+        <div id="communityDropdown" class="dropdown-content">
+            <a href="membership.html">Join Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="resources.html">Resources</a>
+            <a href="service.html">Service</a>
+        </div>
+    </li>
+    
+    <li><a href="login.html">Login</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="page-banner-content">
+                <h1>Our <span class="text-amber">Events</span></h1>
+                <p>Explore, participate, and create memories with APU Hub.</p>
+            </div>
+        </section>
+
+        <section class="section-container" aria-label="Event filters">
+            <div class="filter-section">
+                <div class="filter-group">
+                    <label for="categoryFilter">Category</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="indoor">Indoor Sports</option>
+                        <option value="outdoor">Outdoor Adventures</option>
+                        <option value="service">Service</option>
+                        <option value="arts">Arts & Creative</option>
+                        <option value="water">Water Sports</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="monthFilter">Month</label>
+                    <select id="monthFilter">
+                        <option value="all">All Months</option>
+                        <option value="december">December 2026</option>
+                        <option value="january">January 2027</option>
+                        <option value="february">February 2027</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="searchEvents">Search</label>
+                    <input type="text" id="searchEvents" placeholder="Search events..." />
+                </div>
+            </div>
+        </section>
+
+        <section class="section-container" aria-label="Upcoming events">
+            <div class="section-header">
+                <h2>Upcoming <span class="text-crimson">Events</span></h2>
+            </div>
+            <div class="events-list" id="eventsList">
+                <article class="event-item" data-category="indoor" data-month="december">
+                    <img src="images/events/basketball-tournament.png" alt="Basketball Tournament" loading="lazy" />
+                    <div class="event-details">
+                        <h3>Basketball 3v3 Tournament</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar-alt"></i> <time datetime="2026-12-15">Dec 15, 2026</time></span>
+                            <span><i class="fas fa-clock"></i> 8:00 AM - 5:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Indoor Sports Complex</span>
+                            <span class="spots"><i class="fas fa-users"></i> 15/30 Spots Filled</span>
+                        </div>
+                        <p>Join us for the annual 3v3 basketball tournament. Teams of 3 compete for the championship trophy.</p>
+                        <a href="event-details.html?id=1" class="btn btn-primary">Register Now</a>
+                    </div>
+                </article>
+
+                <article class="event-item" data-category="arts" data-month="december">
+                    <img src="images/events/pottery.png" alt="Pottery Workshop" loading="lazy" />
+                    <div class="event-details">
+                        <h3>Pottery Workshop: Beginner's Session</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar-alt"></i> <time datetime="2026-12-18">Dec 18, 2026</time></span>
+                            <span><i class="fas fa-clock"></i> 2:00 PM - 5:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Creative Arts Studio</span>
+                            <span class="spots"><i class="fas fa-users"></i> 8/12 Spots Filled</span>
+                        </div>
+                        <p>Learn the basics of wheel-throwing and hand-building in this 3-hour introductory workshop.</p>
+                        <a href="event-details.html?id=2" class="btn btn-primary">Register Now</a>
+                    </div>
+                </article>
+
+                <article class="event-item" data-category="outdoor" data-month="december">
+                    <img src="images/events/hiking-trip.png" alt="Hiking Trip" loading="lazy" />
+                    <div class="event-details">
+                        <h3>Weekend Hiking: Jamacho Trail</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar-alt"></i> <time datetime="2026-12-22">Dec 22, 2026</time></span>
+                            <span><i class="fas fa-clock"></i> 7:00 AM - 12:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Jamacho Trail</span>
+                            <span class="spots"><i class="fas fa-users"></i> 20/25 Spots Filled</span>
+                        </div>
+                        <p>Join us for a morning hike through the scenic trails of Jamacho. All skill levels welcome.</p>
+                        <a href="event-details.html?id=3" class="btn btn-primary">Register Now</a>
+                    </div>
+                </article>
+
+                <article class="event-item" data-category="service" data-month="january">
+                    <img src="images/events/river-cleanup.png" alt="River Clean-up" loading="lazy" />
+                    <div class="event-details">
+                        <h3>River Clean-Up Campaign</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar-alt"></i> <time datetime="2027-01-10">Jan 10, 2027</time></span>
+                            <span><i class="fas fa-clock"></i> 8:00 AM - 12:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Klang River</span>
+                            <span class="spots"><i class="fas fa-users"></i> 30/40 Spots Filled</span>
+                        </div>
+                        <p>Join us for our monthly river clean-up campaign. Help us protect our waterways.</p>
+                        <a href="event-details.html?id=4" class="btn btn-primary">Register Now</a>
+                    </div>
+                </article>
+
+                <article class="event-item" data-category="water" data-month="january">
+                    <img src="images/events/water-sports-day.webp" alt="Water Sports Day" loading="lazy" />
+                    <div class="event-details">
+                        <h3>Water Sports Day</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-calendar-alt"></i> <time datetime="2027-01-15">Jan 15, 2027</time></span>
+                            <span><i class="fas fa-clock"></i> 9:00 AM - 4:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Tasik Permaisuri</span>
+                            <span class="spots"><i class="fas fa-users"></i> 12/20 Spots Filled</span>
+                        </div>
+                        <p>Experience Canoeing, and water safety activities. Equipment provided.</p>
+                        <a href="event-details.html?id=5" class="btn btn-primary">Register Now</a>
+                    </div>
+                </article>
+            </div>
+            <p id="noResults" style="display:none; text-align:center; padding:2rem; color:var(--text-slate);">No events found matching your criteria.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>APU Hub</h4>
+                <p>Your creative and recreational hub on campus.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <address>
+                    <p><i class="fas fa-envelope"></i> apuhub@apu.edu.my</p>
+                    <p><i class="fas fa-phone"></i> +977 5123456</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 APU Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="APU Hub - Indoor Recreation, Hiking, Water Sports, and Community Service Club." />
+    <meta name="keywords" content="APU, recreation, sports, hiking, water sports, community service, student club" />
+    <meta name="author" content="APU Hub Team" />
+    <meta name="robots" content="index, follow" />
+    
+    <meta property="og:title" content="APU Hub - Adventure & Recreation" />
+    <meta property="og:description" content="Discover indoor sports, hiking, water sports, and community service at APU." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://apu.edu.my/hub" />
+    
+    <title>APU Hub | Home</title>
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-text">APU</span>
+                    <span class="logo-sub">HUB</span>
+                </a>
+            </div>
+            <button class="hamburger" aria-label="Toggle menu" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+          <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    
+    <!-- About Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('aboutDropdown')">About ▾</a>
+        <div id="aboutDropdown" class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="blog.html">Blog</a>
+        </div>
+    </li>
+    
+    <!-- Activities Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('activitiesDropdown')">Activities ▾</a>
+        <div id="activitiesDropdown" class="dropdown-content">
+            <a href="arts.html">Arts & Rec</a>
+            <a href="events.html">Events</a>
+            <a href="hiking.html">Hiking</a>
+            <a href="water_sports.html">Water Sports</a>
+        </div>
+    </li>
+    
+    <!-- Community Dropdown -->
+    <li class="dropdown">
+        <a href="#" class="dropbtn" onclick="toggleDropdown('communityDropdown')">Community ▾</a>
+        <div id="communityDropdown" class="dropdown-content">
+            <a href="membership.html">Join Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="resources.html">Resources</a>
+            <a href="service.html">Service</a>
+        </div>
+    </li>
+    
+    <li><a href="login.html">Login</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero-section" aria-label="Hero banner">
+            <div class="carousel-container">
+                <div class="carousel-slides">
+                    <div class="slide active" style="background-image: url('images/banner/banner1.jpg');">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <span class="hero-tag">Welcome to APU's Adventure & Recreation Core</span>
+                            <h1>Discover <span class="text-crimson">Indoor</span> & <span class="text-amber">Outdoor</span> Adventures</h1>
+                            <p class="hero-desc">Connect, create, and compete. Experience premium indoor sports, hiking trails, water adventures, and community service — all on campus.</p>
+                            <div class="hero-buttons">
+                                <a href="arts.html" class="btn btn-explore">Explore Activities <i class="fas fa-arrow-right"></i></a>
+                                <a href="#stats" class="btn btn-register">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide" style="background-image: url('images/banner/banner2.png');">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <span class="hero-tag">Explore the Outdoors</span>
+                            <h1>Hiking <span class="text-amber">Adventures</span> Await</h1>
+                            <p class="hero-desc">Join us for scenic trails, campfire nights, and unforgettable experiences in nature.</p>
+                            <div class="hero-buttons">
+                                <a href="hiking.html" class="btn btn-explore">Explore Hiking <i class="fas fa-arrow-right"></i></a>
+                                <a href="membership.html" class="btn btn-register">Join Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide" style="background-image: url('images/banner/banner3.webp');">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <span class="hero-tag">Make a Difference</span>
+                            <h1>Community <span class="text-crimson">Service</span> & Conservation</h1>
+                            <p class="hero-desc">Join our river clean-ups, tree plantation, and environmental conservation projects.</p>
+                            <div class="hero-buttons">
+                                <a href="service.html" class="btn btn-explore">Get Involved <i class="fas fa-arrow-right"></i></a>
+                                <a href="membership.html" class="btn btn-register">Join Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="carouselNext" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                <div class="carousel-indicators" id="carouselIndicators">
+                    <span class="indicator active" data-index="0" role="button" aria-label="Slide 1"></span>
+                    <span class="indicator" data-index="1" role="button" aria-label="Slide 2"></span>
+                    <span class="indicator" data-index="2" role="button" aria-label="Slide 3"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-bar" id="stats">
+            <div class="stat-item">
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Active Members</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Activities & Sports</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="40">0</h3>
+                <p>Annual Events</p>
+            </div>
+        </section>
+
+        <section class="section-container" aria-label="Our clubs">
+            <div class="section-header">
+                <h2>Explore Our <span class="text-crimson">Clubs</span></h2>
+                <p>From indoor recreation to outdoor exploration — there's something for everyone.</p>
+            </div>
+            <div class="grid-container">
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/pottery.png" alt="Indoor Sports" loading="lazy" />
+                        <span class="card-badge">Indoor</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Arts & Recreation</h3>
+                        <p>Basketball, Futsal, Table Tennis, Carrom, Chess, Pottery, and Fine Arts.</p>
+                        <a href="arts.html" class="btn btn-explore" style="margin-top:15px; padding:10px 20px; font-size:0.9rem;">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/hiking.png" alt="Hiking" loading="lazy" />
+                        <span class="card-badge">Outdoor</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Hiking Club</h3>
+                        <p>Scenic trails, campfire nights, photography, and mindfulness in nature.</p>
+                        <a href="hiking.html" class="btn btn-explore" style="margin-top:15px; padding:10px 20px; font-size:0.9rem;">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/activities/kayaking.webp" alt="Water Sports" loading="lazy" />
+                        <span class="card-badge">Adventure</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Water Sports</h3>
+                        <p>Kayaking, rafting, swimming, fishing, and water safety awareness.</p>
+                        <a href="water_sports.html" class="btn btn-explore" style="margin-top:15px; padding:10px 20px; font-size:0.9rem;">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="activity-card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80" alt="Community Service" loading="lazy" />                        <span class="card-badge">Service</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Community Service</h3>
+                        <p>River clean-ups, trail maintenance, tree plantation, and conservation.</p>
+                        <a href="service.html" class="btn btn-explore" style="margin-top:15px; padding:10px 20px; font-size:0.9rem;">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-container testimonial-section" aria-label="Testimonials">
+            <div class="section-header">
+                <h2>What Our <span class="text-amber">Members Say</span></h2>
+            </div>
+            <div class="testimonial-grid">
+                <figure class="testimonial-card">
+                    <blockquote>
+                        <i class="fas fa-quote-left"></i>
+                        <p>Being part of APU Hub has transformed my university experience. The basketball tournaments are incredibly well-organized!</p>
+                    </blockquote>
+                    <figcaption>
+                        <img src="images/team/president.jpeg" alt="Pawan Man Shrestha" loading="lazy" />
+                        <div>
+                            <h4>Pawan Man Shrestha</h4>
+                            <span>President</span>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure class="testimonial-card">
+                    <blockquote>
+                        <i class="fas fa-quote-left"></i>
+                        <p>The pottery workshops are therapeutic and fun. I've discovered a new passion I never knew I had!</p>
+                    </blockquote>
+                    <figcaption>
+                        <img src="images/team/vice-president.png" alt="Bikash Bohara" loading="lazy" />
+                        <div>
+                            <h4>Bikash Bohara</h4>
+                            <span>Creative Arts Member</span>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>APU Hub</h4>
+                <p>Your creative and recreational hub on campus. Join us to explore, create, and connect.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="membership.html">Join Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <address>
+                    <p><i class="fas fa-envelope"></i> apuhub@apu.edu.my</p>
+                    <p><i class="fas fa-phone"></i> +977 5123456</p>
+                    <p><i class="fas fa-map-marker-alt"></i> LBEF, Maitidevi<br />44600 Kathmandu, Nepal</p>
+                </address>
+            </div>
+            <div class="footer-section">
+                <h4>Operating Hours</h4>
+                <p>Monday - Friday: 8:00 AM - 10:00 PM</p>
+                <p>Saturday: 9:00 AM - 6:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 APU Hub. All rights reserved. | Designed with <i class="fas fa-heart"></i> by APU Students</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
